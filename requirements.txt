@@ -1,0 +1,6 @@
+qdrant-client[grpc]
+pymupdf 
+requests 
+tqdm
+# opcional si usas langchain / llamaindex más adelante:
+# pip install langchain llama-index
